@@ -17,7 +17,7 @@ A diferencia de un análisis logístico tradicional centrado únicamente en medi
 
 ## Dashboard interactivo
 
-[Ver dashboard en Looker Studio](PEGA_AQUÍ_TU_ENLACE)
+[Ver dashboard en Looker Studio](https://datastudio.google.com/u/0/reporting/f9570673-6062-4489-9d59-d8cfad556119/page/QhvEG)
 
 Dashboard de cuatro páginas que resume el impacto de los retrasos en la satisfacción, el punto de quiebre por días de demora, el embudo operativo y la retención de clientes.
 
