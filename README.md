@@ -25,7 +25,7 @@ Dashboard de cuatro páginas que resume el impacto de los retrasos en la satisfa
 
 ![Resumen ejecutivo](img/dashboard_01_resumen.png)
 
-![Impacto según días de retraso](img/dashboard_02_gravedad_retraso.png)
+![Impacto según días de retraso](img/dashboard_02_gravedad_retrasos.png)
 
 ![Origen de los retrasos](img/dashboard_03_origen_retrasos.png)
 
