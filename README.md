@@ -15,6 +15,24 @@ A diferencia de un análisis logístico tradicional centrado únicamente en medi
 
 ---
 
+## Dashboard interactivo
+
+[Ver dashboard en Looker Studio](PEGA_AQUÍ_TU_ENLACE)
+
+Dashboard de cuatro páginas que resume el impacto de los retrasos en la satisfacción, el punto de quiebre por días de demora, el embudo operativo y la retención de clientes.
+
+### Vista previa
+
+![Resumen ejecutivo](img/dashboard_01_resumen.png)
+
+![Impacto según días de retraso](img/dashboard_02_gravedad_retraso.png)
+
+![Origen de los retrasos](img/dashboard_03_origen_retrasos.png)
+
+![Retención de clientes](img/dashboard_04_retencion.png)
+
+---
+
 ## Tabla de Contenidos
 
 - [Descripción](#descripción)
